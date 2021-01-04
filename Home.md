@@ -1,25 +1,25 @@
 # smarthop
 
-*smarthop*は[沖電気工業製920MHz帯マルチホップ無線SmartHop無線通信モジュール](https://www.oki.com/jp/920M/)用の**非公式**Pythonパッケージです。
+*smarthop*は[沖電気工業製 920MHz 帯マルチホップ無線 SmartHop 無線通信モジュール](https://www.oki.com/jp/920M/)用の**非公式**Python パッケージです。
 
 ## インストール方法
 
-pipを使用して、GitHubからインストール可能です。
+pip を使用して、GitHub からインストール可能です。
 
-```bash
+```
 $ pip install git+https://github.com/556adarah/smarthop
 ```
 
 ## 依存関係
 
-* Python 3.6以上
-* [pyserial](https://pythonhosted.org/pyserial/) 3.0以上
-* [jsonschema](https://python-jsonschema.readthedocs.io/en/stable/)
+- Python 3.6 以上
+- [pyserial](https://pythonhosted.org/pyserial/) 3.0 以上
+- [jsonschema](https://python-jsonschema.readthedocs.io/en/stable/)
 
 ## クイックスタート
 
 ```python
->>> # モジュールのインポート
+>>> # パッケージのインポート
 >>> from smarthop import sr920
 
 >>> # シリアルポートを指定してインスタンス作成
@@ -53,5 +53,5 @@ True
 
 ## 参考資料
 
-* [SmartHop SR無線モジュール取扱説明書（V2対応版）](https://www.oki.com/jp/920M/support/#sr-manual)／沖電気工業／2020年1月版
-* [SmartHop SR無線モジュールAPI仕様書（V2対応版）](https://www.oki.com/jp/920M/support/#sr-api)／沖電気工業／2020年6月版
+- [SmartHop SR 無線モジュール取扱説明書（V2 対応版）](https://www.oki.com/jp/920M/support/#sr-manual)／沖電気工業／2020 年 1 月版
+- [SmartHop SR 無線モジュール API 仕様書（V2 対応版）](https://www.oki.com/jp/920M/support/#sr-api)／沖電気工業／2020 年 6 月版
