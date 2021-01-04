@@ -33,8 +33,8 @@ True
 >>> sr.start()
 True
 
->>> # データ送信
->>> sr.send_data(b"Hello, world!")
+>>> # ショートアドレス0002宛にデータ送信
+>>> sr.send_data(b"Hello, world!", destination="0002")
 True
 
 >>> # ポートを閉じる
@@ -44,7 +44,7 @@ True
 >>> with sr920.SR920("/dev/ttyS4") as sr:
 ...   sr.load_config("coordinator.json")
 ...   sr.start()
-...   sr.send_data(b"Hello, world!")
+...   sr.send_data(b"Hello, world!", destination="0002")
 ...
 True
 True
