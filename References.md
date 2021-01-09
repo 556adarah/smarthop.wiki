@@ -13,6 +13,7 @@ smarthop は沖電気工業製 920MHz 帯マルチホップ無線 SmartHop 無�
 - [smarthop.sr920 パッケージ](#smarthopsr920-パッケージ)
   - [クラス](#クラス)
   - [列挙型](#列挙型)
+  - [補足情報](#補足情報)
 
 <!-- /code_chunk_output -->
 
@@ -45,3 +46,7 @@ smarthop は沖電気工業製 920MHz 帯マルチホップ無線 SmartHop 無�
 | [SR920TxPower](Enums#sr920txpower)                                 | 送信出力設定の設定値の種類を表します。                                          |
 | [SR920NodeType](Enums#sr920nodetype)                               | ノードタイプ設定の設定値の種類を表します。                                      |
 | [SR920OperationMode](Enums#sr920operationmode)                     | SR 無線モジュールの動作タイプの種類（省電力、バランス、低遅延、等）を表します。 |
+
+### 補足情報
+
+- [設定ファイル](SR920ConfigFile)

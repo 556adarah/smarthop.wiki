@@ -71,6 +71,8 @@ True
 True
 ```
 
+smarthop パッケージの詳細は[リファレンス](References)をご確認ください。
+
 ## 参考資料
 
 - [SmartHop SR 無線モジュール取扱説明書（V2 対応版）／沖電気工業／2020 年 1 月版](https://www.oki.com/jp/920M/support/#sr-manual)

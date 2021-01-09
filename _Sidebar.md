@@ -17,3 +17,5 @@
     - [SR920TxPower](Enums#sr920txpower)
     - [SR920NodeType](Enums#sr920nodetype)
     - [SR920OperationMode](Enums#sr920operationmode)
+  - 補足情報
+    - [設定ファイル](SR920ConfigFile)
