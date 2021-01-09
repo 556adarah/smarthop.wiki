@@ -92,7 +92,7 @@ class SR920CommandId(enum.Enum):
 
 ## SR920ConfigId
 
-SR 無線モジュール設定の識別子を表します。
+SR 無線モジュール設定の識別子の種類を表します。
 
 ```python
 class SR920ConfigId(enum.Enum):
@@ -215,7 +215,7 @@ class SR920FixedAddressControlMode(enum.Enum):
 class SR920TxPower(enum.Enum):
 ```
 
-送信出力設定の設定値を表します。
+送信出力設定の設定値の種類を表します。
 
 ### フィールド
 
@@ -228,7 +228,7 @@ class SR920TxPower(enum.Enum):
 
 ## SR920NodeType
 
-ノードタイプ設定の設定値を表します。
+ノードタイプ設定の設定値の種類を表します。
 
 ```python
 class SR920NodeType(enum.Enum):
