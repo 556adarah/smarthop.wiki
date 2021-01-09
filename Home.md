@@ -1,6 +1,6 @@
 # smarthop
 
-*smarthop*は[沖電気工業製 920MHz 帯マルチホップ無線 SmartHop 無線通信モジュール](https://www.oki.com/jp/920M/)用の**非公式**Python パッケージです。
+*smarthop* は[沖電気工業製 920MHz 帯マルチホップ無線 SmartHop 無線通信モジュール](https://www.oki.com/jp/920M/)用の **非公式** Python パッケージです。
 
 ## インストール方法
 
@@ -19,13 +19,13 @@ $ pip install git+https://github.com/556adarah/smarthop
 ## クイックスタート
 
 ```python
->>> # パッケージのインポート
+>>> # smarthop.sr920 パッケージのインポート
 >>> from smarthop import sr920
 
 >>> # シリアルポートを指定してインスタンス作成
 >>> sr = sr920.SR920("/dev/ttyS4")
 
->>> # JSONファイルから設定読み込み
+>>> # JSON ファイルから設定読み込み
 >>> sr.load_config("coordinator.json")
 True
 
@@ -33,18 +33,18 @@ True
 >>> sr.start()
 True
 
->>> # ショートアドレス0002宛にデータ送信
+>>> # ショートアドレス 0002 宛にデータ送信
 >>> sr.send_data(b"Hello, world!", destination="0002")
 True
 
 >>> # ポートを閉じる
 >>> sr.close()
 
->>> # with構文も使用可能
+>>> # with 構文も使用可能
 >>> with sr920.SR920("/dev/ttyS4") as sr:
-...   sr.load_config("coordinator.json")
-...   sr.start()
-...   sr.send_data(b"Hello, world!", destination="0002")
+...     sr.load_config("coordinator.json")
+...     sr.start()
+...     sr.send_data(b"Hello, world!", destination="0002")
 ...
 True
 True
@@ -53,5 +53,5 @@ True
 
 ## 参考資料
 
-- [SmartHop SR 無線モジュール取扱説明書（V2 対応版）](https://www.oki.com/jp/920M/support/#sr-manual)／沖電気工業／2020 年 1 月版
-- [SmartHop SR 無線モジュール API 仕様書（V2 対応版）](https://www.oki.com/jp/920M/support/#sr-api)／沖電気工業／2020 年 6 月版
+- [SmartHop SR 無線モジュール取扱説明書（V2 対応版）／沖電気工業／2020 年 1 月版](https://www.oki.com/jp/920M/support/#sr-manual)
+- [SmartHop SR 無線モジュール API 仕様書（V2 対応版）／沖電気工業／2020 年 6 月版](https://www.oki.com/jp/920M/support/#sr-api)
