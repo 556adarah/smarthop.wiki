@@ -43,7 +43,7 @@ class SR920Command:
 
 <dl>
 <dt>command_id</dt>
-<dd><code><a href="Enums#SR920CommandId">SR920CommandId</code> 列挙型の値。</dd>
+<dd><code><a href="Enums#sr920commandid">SR920CommandId</code> 列挙型の値。</dd>
 <dt>parameters</dt>
 <dd>API コマンドのパラメーターを表す <code>dict</code> オブジェクト。パラメーターが存在しない場合は <code>None</code>。</dd>
 </dl>
