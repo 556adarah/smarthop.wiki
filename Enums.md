@@ -16,6 +16,9 @@ smarthop.sr920 パッケージで定義される列挙型の一覧です。
 - [SR920NetworkState](#sr920networkstate)
 - [SR920NodeListType](#sr920nodelisttype)
 - [SR920FixedAddressControlMode](#sr920fixedaddresscontrolmode)
+- [SR920RadioMeasurementMode](#sr920radiomeasurementmode)
+- [SR920FirmwareUpdateCommandId](#sr920firmwareupdatecommandid)
+- [SR920ChannelScanMode](#sr920channelscanmode)
 - [SR920TxPower](#sr920txpower)
 - [SR920NodeType](#sr920nodetype)
 - [SR920OperationMode](#sr920operationmode)
@@ -206,6 +209,62 @@ class SR920FixedAddressControlMode(enum.Enum):
 | REMOVE       | 0x02 | 削除                                           |
 | SAVE         | 0x03 | 保存 1（固定アドレステーブルの保存）           |
 | IMPORT       | 0x04 | 保存 2（動的アドレステーブルからのインポート） |
+
+---
+
+## SR920RadioMeasurementMode
+
+電波測定要求・応答コマンドで使用される操作の種類を表します。
+
+```python
+class SR920RadioMeasurementMode(enum.Enum):
+```
+
+### フィールド
+
+| フィールド名  |  値  | 説明                           |
+| :------------ | :--: | :----------------------------- |
+| START_SEND    | 0x01 | 基点ノードへの電波測定開始     |
+| START_RECEIVE | 0x02 | 終点ノードへの電波測定開始     |
+| RESULT        | 0x03 | 基点・終点ノードからの結果収集 |
+| ABORT         | 0x04 | 基点ノードへの電波測定中止     |
+
+---
+
+## SR920FirmwareUpdateCommandId
+
+ファームウェア更新要求・応答コマンドで使用されるサブコマンドの識別子の種類を表します。
+
+```python
+class SR920FirmwareUpdateCommandId(enum.Enum):
+```
+
+### フィールド
+
+| フィールド名 |  値  | 説明                         |
+| :----------- | :--: | :--------------------------- |
+| START        | 0x02 | 更新開始                     |
+| WRITE        | 0x03 | ファームウェアデータ書き込み |
+| CHECK        | 0x04 | 書き込み結果確認             |
+| RESET        | 0x05 | 再起動                       |
+| GET_VERSION  | 0x06 | バージョン取得               |
+
+---
+
+## SR920ChannelScanMode
+
+チャネルスキャン要求・応答コマンドで使用される操作の種類を表します。
+
+```python
+class SR920ChannelScanMode(enum.Enum):
+```
+
+### フィールド
+
+| フィールド名 |  値  | 説明         |
+| :----------- | :--: | :----------- |
+| START        | 0x00 | スキャン開始 |
+| STOP         | 0x01 | スキャン停止 |
 
 ---
 

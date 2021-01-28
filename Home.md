@@ -35,6 +35,7 @@ $ pip install git+https://github.com/556adarah/smarthop
 - Python 3.6 以上
 - [pyserial](https://pythonhosted.org/pyserial/) 3.0 以上
 - [jsonschema](https://python-jsonschema.readthedocs.io/en/stable/)
+- [tqdm](https://tqdm.github.io/)
 
 ## クイックスタート
 
