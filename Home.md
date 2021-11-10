@@ -6,16 +6,10 @@ _smarthop_ は[沖電気工業製 920MHz 帯マルチホップ無線 SmartHop �
 <summary>索引</summary>
 <div>
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=2 depthTo=3 orderedList=false} -->
-
-<!-- code_chunk_output -->
-
 - [インストール方法](#インストール方法)
 - [依存関係](#依存関係)
 - [クイックスタート](#クイックスタート)
 - [参考資料](#参考資料)
-
-<!-- /code_chunk_output -->
 
 </div>
 </details>

@@ -6,10 +6,6 @@
 <summary>索引</summary>
 <div>
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=2 depthTo=3 orderedList=false} -->
-
-<!-- code_chunk_output -->
-
 - [メンバー](#メンバー)
   - [TX_POWER](#tx_power)
   - [LED](#led)
@@ -26,8 +22,6 @@
 - [設定例](#設定例)
   - [親機（スリープなし）、省電力タイプ、固定アドレス設定あり](#親機スリープなし省電力タイプ固定アドレス設定あり)
   - [子機（スリープあり）、低遅延タイプ](#子機スリープあり低遅延タイプ)
-
-<!-- /code_chunk_output -->
 
 </div>
 </details>

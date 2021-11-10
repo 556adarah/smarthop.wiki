@@ -6,10 +6,6 @@ smarthop.sr920 パッケージで定義される列挙型の一覧です。
 <summary>索引</summary>
 <div>
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=2 depthTo=2 orderedList=false} -->
-
-<!-- code_chunk_output -->
-
 - [SR920CommandId](#sr920commandid)
 - [SR920ConfigId](#sr920configid)
 - [SR920NetworkMode](#sr920networkmode)
@@ -22,8 +18,6 @@ smarthop.sr920 パッケージで定義される列挙型の一覧です。
 - [SR920TxPower](#sr920txpower)
 - [SR920NodeType](#sr920nodetype)
 - [SR920OperationMode](#sr920operationmode)
-
-<!-- /code_chunk_output -->
 
 </div>
 </details>
@@ -103,38 +97,38 @@ class SR920ConfigId(enum.Enum):
 
 ### フィールド
 
-| フィールド名                     |  値  | 説明                             |
-| :------------------------------- | :--: | :------------------------------- |
-| TX_POWER                         | 0x02 | 送信出力                         |
-| MAC_ADDRESS                      | 0x12 | MAC アドレス                     |
-| ASYNC_FALLBACK_COUNT             | 0x22 | 非同期通信切替回数               |
-| LED                              | 0x30 | LED 設定                         |
-| DUMMY_SIZE                       | 0x31 | UART 通信における Dummy 部サイズ |
-| PARENT_SELECTION_MODE            | 0xA2 | 中継親選択モード                 |
-| ENABLE_ENCRYPTION                | 0xA6 | 暗号化パケットの中継制御         |
-| AUTO_START                       | 0xA7 | NWK 自動スタート設定             |
-| MAC_RETRY_COUNT                  | 0xA9 | MAC 再送回数                     |
-| NODE_TYPE                        | 0xB1 | ノードタイプ                     |
-| NETWORK_ADDRESS                  | 0xB2 | NWK アドレス                     |
-| HELLO_INTERVAL                   | 0xB3 | HELLO 送信設定                   |
-| RREC_INTERVAL                    | 0xB4 | RREC 送信設定                    |
-| UPLINK_RETRY                     | 0xB5 | 上り再送設定                     |
-| DOWNLINK_RETRY                   | 0xB6 | 下り再送設定                     |
-| SLEEP_INTERVAL                   | 0xBB | 省電力周期                       |
-| UPLINK_STATISTICS                | 0xBC | 上り通信統計情報                 |
-| DOWNLINK_STATISTICS              | 0xBD | 下り通信統計情報                 |
-| HELLO_STATISTICS                 | 0xBF | HELLO 統計情報                   |
-| RREC_STATISTICS                  | 0xBE | RREC 統計情報                    |
-| PREFERRED_PARENT_NODE            | 0xC1 | 優先送信先の設定                 |
-| DELETE_UNREACHABLE_NEIGHBOR_INFO | 0xC2 | 送信失敗時の隣接情報削除         |
-| CHANNEL                          | 0xC5 | 無線チャネル                     |
-| PAN_ID                           | 0xC6 | PAN ID                           |
-| ENCRYPTION_KEY                   | 0xC7 | 暗号鍵                           |
-| HELLO_REQUEST_INTERVAL           | 0xC9 | HELLO 要求設定                   |
-| ROUTE_EXPIRED                    | 0xD1 | 経路キャッシュ時間               |
-| KEY_RENEWAL_INTERVAL             | 0xD4 | 鍵更新設定                       |
-| TIME_SYNC                        | 0xF0 | 時刻同期設定                     |
-| ENABLE_DATA_ENCRYPTION           | 0xF3 | ユーザーデータ暗号化             |
+| フィールド名                     |  値   | 説明                             |
+| :------------------------------- | :---: | :------------------------------- |
+| TX_POWER                         | 0x02  | 送信出力                         |
+| MAC_ADDRESS                      | 0x12  | MAC アドレス                     |
+| ASYNC_FALLBACK_COUNT             | 0x22  | 非同期通信切替回数               |
+| LED                              | 0x30  | LED 設定                         |
+| DUMMY_SIZE                       | 0x31  | UART 通信における Dummy 部サイズ |
+| PARENT_SELECTION_MODE            | 0xA2  | 中継親選択モード                 |
+| ENABLE_ENCRYPTION                | 0xA6  | 暗号化パケットの中継制御         |
+| AUTO_START                       | 0xA7  | NWK 自動スタート設定             |
+| MAC_RETRY_COUNT                  | 0xA9  | MAC 再送回数                     |
+| NODE_TYPE                        | 0xB1  | ノードタイプ                     |
+| NETWORK_ADDRESS                  | 0xB2  | NWK アドレス                     |
+| HELLO_INTERVAL                   | 0xB3  | HELLO 送信設定                   |
+| RREC_INTERVAL                    | 0xB4  | RREC 送信設定                    |
+| UPLINK_RETRY                     | 0xB5  | 上り再送設定                     |
+| DOWNLINK_RETRY                   | 0xB6  | 下り再送設定                     |
+| SLEEP_INTERVAL                   | 0xBB  | 省電力周期                       |
+| UPLINK_STATISTICS                | 0xBC  | 上り通信統計情報                 |
+| DOWNLINK_STATISTICS              | 0xBD  | 下り通信統計情報                 |
+| HELLO_STATISTICS                 | 0xBF  | HELLO 統計情報                   |
+| RREC_STATISTICS                  | 0xBE  | RREC 統計情報                    |
+| PREFERRED_PARENT_NODE            | 0xC1  | 優先送信先の設定                 |
+| DELETE_UNREACHABLE_NEIGHBOR_INFO | 0xC2  | 送信失敗時の隣接情報削除         |
+| CHANNEL                          | 0xC5  | 無線チャネル                     |
+| PAN_ID                           | 0xC6  | PAN ID                           |
+| ENCRYPTION_KEY                   | 0xC7  | 暗号鍵                           |
+| HELLO_REQUEST_INTERVAL           | 0xC9  | HELLO 要求設定                   |
+| ROUTE_EXPIRED                    | 0xD1  | 経路キャッシュ時間               |
+| KEY_RENEWAL_INTERVAL             | 0xD4  | 鍵更新設定                       |
+| TIME_SYNC                        | 0xF0  | 時刻同期設定                     |
+| ENABLE_DATA_ENCRYPTION           | 0xF3  | ユーザーデータ暗号化             |
 
 ---
 
@@ -148,11 +142,11 @@ class SR920NetworkMode(enum.Enum):
 
 ### フィールド
 
-| フィールド名       |  値  | 説明                       |
-| :----------------- | :--: | :------------------------- |
-| START_NETWORK      | 0x04 | NWK スタート               |
-| START_CHANNEL_SCAN | 0x0A | チャネルスキャンモード開始 |
-| STOP_CHANNEL_SCAN  | 0x0B | チャネルスキャンモード終了 |
+| フィールド名       |  値   | 説明                       |
+| :----------------- | :---: | :------------------------- |
+| START_NETWORK      | 0x04  | NWK スタート               |
+| START_CHANNEL_SCAN | 0x0A  | チャネルスキャンモード開始 |
+| STOP_CHANNEL_SCAN  | 0x0B  | チャネルスキャンモード終了 |
 
 ---
 
@@ -166,12 +160,12 @@ class SR920NetworkState(enum.Enum):
 
 ### フィールド
 
-| フィールド名       |  値  | 説明                         |
-| :----------------- | :--: | :--------------------------- |
-| ADDRESS_CHANGED    | 0x00 | アドレス通知                 |
-| MODULE_INITIALIZED | 0x02 | ネットワーク機能の初期化完了 |
-| NODE_CONNECTED     | 0x03 | ネットワークへの子機参加     |
-| NODE_DISCONNECTED  | 0x04 | ネットワークからの子機離脱   |
+| フィールド名       |  値   | 説明                         |
+| :----------------- | :---: | :--------------------------- |
+| ADDRESS_CHANGED    | 0x00  | アドレス通知                 |
+| MODULE_INITIALIZED | 0x02  | ネットワーク機能の初期化完了 |
+| NODE_CONNECTED     | 0x03  | ネットワークへの子機参加     |
+| NODE_DISCONNECTED  | 0x04  | ネットワークからの子機離脱   |
 
 ---
 
@@ -185,11 +179,11 @@ class SR920NodeListType(enum.Enum):
 
 ### フィールド
 
-| フィールド名    |  値  | 説明                                                   |
-| :-------------- | :--: | :----------------------------------------------------- |
-| FIXED_ADDRESS   | 0x00 | ショートアドレスが固定的に割り当てられている子機の一覧 |
-| DYNAMIC_ADDRESS | 0x01 | ショートアドレスが動的に割り当てられている子機の一覧   |
-| CONNECTED       | 0x02 | 現在、無線ネットワークに参加している子機の一覧         |
+| フィールド名    |  値   | 説明                                                   |
+| :-------------- | :---: | :----------------------------------------------------- |
+| FIXED_ADDRESS   | 0x00  | ショートアドレスが固定的に割り当てられている子機の一覧 |
+| DYNAMIC_ADDRESS | 0x01  | ショートアドレスが動的に割り当てられている子機の一覧   |
+| CONNECTED       | 0x02  | 現在、無線ネットワークに参加している子機の一覧         |
 
 ---
 
@@ -203,12 +197,12 @@ class SR920FixedAddressControlMode(enum.Enum):
 
 ### フィールド
 
-| フィールド名 |  値  | 説明                                           |
-| :----------- | :--: | :--------------------------------------------- |
-| ADD          | 0x01 | 登録                                           |
-| REMOVE       | 0x02 | 削除                                           |
-| SAVE         | 0x03 | 保存 1（固定アドレステーブルの保存）           |
-| IMPORT       | 0x04 | 保存 2（動的アドレステーブルからのインポート） |
+| フィールド名 |  値   | 説明                                           |
+| :----------- | :---: | :--------------------------------------------- |
+| ADD          | 0x01  | 登録                                           |
+| REMOVE       | 0x02  | 削除                                           |
+| SAVE         | 0x03  | 保存 1（固定アドレステーブルの保存）           |
+| IMPORT       | 0x04  | 保存 2（動的アドレステーブルからのインポート） |
 
 ---
 
@@ -222,12 +216,12 @@ class SR920RadioMeasurementMode(enum.Enum):
 
 ### フィールド
 
-| フィールド名  |  値  | 説明                           |
-| :------------ | :--: | :----------------------------- |
-| START_SEND    | 0x01 | 基点ノードへの電波測定開始     |
-| START_RECEIVE | 0x02 | 終点ノードへの電波測定開始     |
-| RESULT        | 0x03 | 基点・終点ノードからの結果収集 |
-| ABORT         | 0x04 | 基点ノードへの電波測定中止     |
+| フィールド名  |  値   | 説明                           |
+| :------------ | :---: | :----------------------------- |
+| START_SEND    | 0x01  | 基点ノードへの電波測定開始     |
+| START_RECEIVE | 0x02  | 終点ノードへの電波測定開始     |
+| RESULT        | 0x03  | 基点・終点ノードからの結果収集 |
+| ABORT         | 0x04  | 基点ノードへの電波測定中止     |
 
 ---
 
@@ -241,13 +235,13 @@ class SR920FirmwareUpdateCommandId(enum.Enum):
 
 ### フィールド
 
-| フィールド名 |  値  | 説明                         |
-| :----------- | :--: | :--------------------------- |
-| START        | 0x02 | 更新開始                     |
-| WRITE        | 0x03 | ファームウェアデータ書き込み |
-| CHECK        | 0x04 | 書き込み結果確認             |
-| RESET        | 0x05 | 再起動                       |
-| GET_VERSION  | 0x06 | バージョン取得               |
+| フィールド名 |  値   | 説明                         |
+| :----------- | :---: | :--------------------------- |
+| START        | 0x02  | 更新開始                     |
+| WRITE        | 0x03  | ファームウェアデータ書き込み |
+| CHECK        | 0x04  | 書き込み結果確認             |
+| RESET        | 0x05  | 再起動                       |
+| GET_VERSION  | 0x06  | バージョン取得               |
 
 ---
 
@@ -261,10 +255,10 @@ class SR920ChannelScanMode(enum.Enum):
 
 ### フィールド
 
-| フィールド名 |  値  | 説明         |
-| :----------- | :--: | :----------- |
-| START        | 0x00 | スキャン開始 |
-| STOP         | 0x01 | スキャン停止 |
+| フィールド名 |  値   | 説明         |
+| :----------- | :---: | :----------- |
+| START        | 0x00  | スキャン開始 |
+| STOP         | 0x01  | スキャン停止 |
 
 ---
 
@@ -278,10 +272,10 @@ class SR920TxPower(enum.Enum):
 
 ### フィールド
 
-| フィールド名 |  値  | 説明 |
-| :----------- | :--: | :--- |
-| TX_1mW       | 0x01 | 1mW  |
-| TX_20mW      | 0x02 | 20mW |
+| フィールド名 |  値   | 説明 |
+| :----------- | :---: | :--- |
+| TX_1mW       | 0x01  | 1mW  |
+| TX_20mW      | 0x02  | 20mW |
 
 ---
 
@@ -295,12 +289,12 @@ class SR920NodeType(enum.Enum):
 
 ### フィールド
 
-| フィールド名      |  値  | 説明                 |
-| :---------------- | :--: | :------------------- |
-| COORDINATOR       | 0x00 | 親機（スリープなし） |
-| ROUTER            | 0x02 | 子機（スリープなし） |
-| SLEEP_COORDINATOR | 0x04 | 親機（スリープあり） |
-| SLEEP_ROUTER      | 0x03 | 子機（スリープあり） |
+| フィールド名      |  値   | 説明                 |
+| :---------------- | :---: | :------------------- |
+| COORDINATOR       | 0x00  | 親機（スリープなし） |
+| ROUTER            | 0x02  | 子機（スリープなし） |
+| SLEEP_COORDINATOR | 0x04  | 親機（スリープあり） |
+| SLEEP_ROUTER      | 0x03  | 子機（スリープあり） |
 
 ### メソッド
 
@@ -332,9 +326,9 @@ class SR920OperationMode(enum.Enum):
 
 ### フィールド
 
-| フィールド名 |  値  | 説明         |
-| :----------- | :--: | :----------- |
-| POWER_SAVING | 0x01 | 省電力       |
-| BALANCE      | 0x02 | バランス     |
-| LOW_LATENCY  | 0x03 | 低遅延       |
-| NON_SLEEP    | 0x04 | スリープなし |
+| フィールド名 |  値   | 説明         |
+| :----------- | :---: | :----------- |
+| POWER_SAVING | 0x01  | 省電力       |
+| BALANCE      | 0x02  | バランス     |
+| LOW_LATENCY  | 0x03  | 低遅延       |
+| NON_SLEEP    | 0x04  | スリープなし |

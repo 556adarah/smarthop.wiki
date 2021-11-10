@@ -12,10 +12,6 @@ class SR920Command:
 <summary>索引</summary>
 <div>
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=2 depthTo=3 orderedList=false} -->
-
-<!-- code_chunk_output -->
-
 - [コンストラクター](#コンストラクター)
 - [プロパティ](#プロパティ)
   - [command_id](#command_id)
@@ -23,8 +19,6 @@ class SR920Command:
 - [メソッド](#メソッド)
   - [to_bytes](#to_bytes)
   - [parse](#parse)
-
-<!-- /code_chunk_output -->
 
 </div>
 </details>
@@ -43,7 +37,7 @@ class SR920Command:
 
 <dl>
 <dt>command_id</dt>
-<dd><code><a href="Enums#sr920commandid">SR920CommandId</code> 列挙型の値。</dd>
+<dd><code><a href="Enums#sr920commandid">SR920CommandId</a></code> 列挙型の値。</dd>
 <dt>parameters</dt>
 <dd>API コマンドのパラメーターを表す <code>dict</code> オブジェクト。パラメーターが存在しない場合は <code>None</code>。</dd>
 </dl>
