@@ -209,6 +209,7 @@ class SR920FixedAddressControlMode(enum.Enum):
 ## SR920RadioMeasurementMode
 
 電波測定要求・応答コマンドで使用される操作の種類を表します。
+（v0.1 beta 2 以降）
 
 ```python
 class SR920RadioMeasurementMode(enum.Enum):
@@ -228,6 +229,7 @@ class SR920RadioMeasurementMode(enum.Enum):
 ## SR920FirmwareUpdateCommandId
 
 ファームウェア更新要求・応答コマンドで使用されるサブコマンドの識別子の種類を表します。
+（v0.1 beta 2 以降）
 
 ```python
 class SR920FirmwareUpdateCommandId(enum.Enum):
@@ -248,6 +250,7 @@ class SR920FirmwareUpdateCommandId(enum.Enum):
 ## SR920ChannelScanMode
 
 チャネルスキャン要求・応答コマンドで使用される操作の種類を表します。
+（v0.1 beta 2 以降）
 
 ```python
 class SR920ChannelScanMode(enum.Enum):
