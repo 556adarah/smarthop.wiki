@@ -76,8 +76,8 @@ class SR920CommandId(enum.Enum):
 | CONTROL_FIXED_ADDRESS_RESPONSE     | 0x0341 | 固定アドレス設定応答   |
 | MEASURE_RADIO_STATUS_REQUEST       | 0x0342 | 電波測定要求           |
 | MEASURE_RADIO_STATUS_RESPONSE      | 0x0343 | 電波測定応答           |
-| UPDATE_FIRMWARE_REQUEST            | 0x0742 | ファーム更新要求       |
-| UPDATE_FIRMWARE_RESPONSE           | 0x0743 | ファーム更新応答       |
+| UPDATE_FIRMWARE_REQUEST            | 0x0740 | ファーム更新要求       |
+| UPDATE_FIRMWARE_RESPONSE           | 0x0741 | ファーム更新応答       |
 | GET_MY_NEIGHBOR_INFO_REQUEST       | 0x0744 | 隣接ノード情報取得要求 |
 | GET_MY_NEIGHBOR_INFO_RESPONSE      | 0x0745 | 隣接ノード情報取得応答 |
 | GET_NETWORK_ADDRESS_REQUEST        | 0x07F6 | NWK アドレス取得要求   |
