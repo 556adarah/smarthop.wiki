@@ -10,6 +10,7 @@ _smarthop_ は[沖電気工業製 920MHz 帯マルチホップ無線 SmartHop �
 - [依存関係](#依存関係)
 - [クイックスタート](#クイックスタート)
 - [参考資料](#参考資料)
+- [更新履歴](#更新履歴)
 
 </div>
 </details>
@@ -72,3 +73,7 @@ smarthop パッケージの詳細は[リファレンス](References)をご確認
 
 - [SmartHop SR 無線モジュール取扱説明書（V2 対応版）／沖電気工業／2020 年 1 月版](https://www.oki.com/jp/920M/support/#sr-manual)
 - [SmartHop SR 無線モジュール API 仕様書（V2 対応版）／沖電気工業／2020 年 6 月版](https://www.oki.com/jp/920M/support/#sr-api)
+
+## 更新履歴
+
+更新履歴は[Releases](/556adarah/smarthop/releases)をご確認ください。
