@@ -8,11 +8,17 @@
 
 - [メンバー](#メンバー)
   - [TX_POWER](#tx_power)
+  - [ASYNC_FALLBACK_COUNT](#async_fallback_count)
   - [LED](#led)
   - [DUMMY_SIZE](#dummy_size)
+  - [ENABLE_ENCRYPTION](#enable_encryption)
   - [AUTO_START](#auto_start)
+  - [MAC_RETRY_COUNT](#mac_retry_count)
   - [NODE_TYPE](#node_type)
+  - [PREFERRED_PARENT_NODE](#preferred_parent_node)
+  - [DELETE_UNREACHABLE_NEIGHBOR_INFO](#delete_unreachable_neighbor_info)
   - [CHANNEL](#channel)
+  - [ENABLE_DATA_ENCRYPTION](#enable_data_encryption)
   - [PAN_ID](#pan_id)
   - [ENCRYPTION_KEY](#encryption_key)
   - [ENABLE_TIME_SYNC](#enable_time_sync)
@@ -39,6 +45,15 @@
 - 初期値: `TX_20mW`
 - 補足: 各設定値が表す内容は <code><a href="Enums#sr920txpower">SR920TxPower</a></code> 列挙型を参照してください。
 
+### ASYNC_FALLBACK_COUNT
+
+非同期通信切替回数を設定します。（v0.1 beta 3 以降）
+
+- データ型: integer
+- 最小値: 0
+- 最大値: 255
+- 初期値: 2
+
 ### LED
 
 LED 設定を指定します。
@@ -55,12 +70,28 @@ UART 通信における Dummy 部サイズを設定します。
 - 最大値: 1024
 - 初期値: 8
 
+### ENABLE_ENCRYPTION
+
+暗号化パケットの中継制御を設定します。（v0.1 beta 3 以降）
+
+- データ型: boolean
+- 初期値: `true`
+
 ### AUTO_START
 
 NWK 自動スタート設定を指定します。
 
 - データ型: boolean
 - 初期値: `false`
+
+### MAC_RETRY_COUNT
+
+MAC 再送回数を設定します。（v0.1 beta 3 以降）
+
+- データ型: integer
+- 最小値: 0
+- 最大値: 7
+- 初期値: 3
 
 ### NODE_TYPE
 
@@ -70,6 +101,21 @@ NWK 自動スタート設定を指定します。
 - 値: `COORDINATOR`, `ROUTER`, `SLEEP_COORDINATOR`, `SLEEP_ROUTER` のいずれか
 - 初期値: `SLEEP_ROUTER`
 - 補足: 各設定値が表す内容は <code><a href="Enums#sr920nodetype">SR920NodeType</a></code> 列挙型を参照してください。
+
+### PREFERRED_PARENT_NODE
+
+優先送信先の設定を指定します。（v0.1 beta 3 以降）
+
+- データ型: array
+- 値: ショートアドレスを表す 4 桁の 16 進数文字列
+- 最大サイズ: 3
+
+### DELETE_UNREACHABLE_NEIGHBOR_INFO
+
+送信失敗時の隣接情報削除を設定します。（v0.1 beta 3 以降）
+
+- データ型: boolean
+- 初期値: `false`
 
 ### CHANNEL
 
@@ -83,6 +129,13 @@ NWK 自動スタート設定を指定します。
 #### 注釈
 
 同一のネットワークに参加するすべての親機と子機で同じ値を設定してください。
+
+### ENABLE_DATA_ENCRYPTION
+
+ユーザデータ暗号化を設定します。（v0.1 beta 3 以降）
+
+- データ型: boolean
+- 初期値: `true`
 
 ### PAN_ID
 
