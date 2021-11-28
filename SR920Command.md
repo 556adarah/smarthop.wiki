@@ -9,7 +9,7 @@ class SR920Command:
 ```
 
 <details>
-<summary>索引</summary>
+<summary>索引（クリックして開閉）</summary>
 <div>
 
 - [コンストラクター](#コンストラクター)

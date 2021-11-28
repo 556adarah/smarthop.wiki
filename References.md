@@ -3,7 +3,7 @@
 smarthop は沖電気工業製 920MHz 帯マルチホップ無線 SmartHop 無線通信モジュール用の **非公式** Python パッケージです。
 
 <details>
-<summary>索引</summary>
+<summary>索引（クリックして開閉）</summary>
 <div>
 
 - [smarthop.sr920 パッケージ](#smarthopsr920-パッケージ)

@@ -3,7 +3,7 @@
 _smarthop_ は[沖電気工業製 920MHz 帯マルチホップ無線 SmartHop 無線通信モジュール](https://www.oki.com/jp/920M/)用の **非公式** Python パッケージです。
 
 <details>
-<summary>索引</summary>
+<summary>索引（クリックして開閉）</summary>
 <div>
 
 - [インストール方法](#インストール方法)

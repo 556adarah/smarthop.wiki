@@ -3,7 +3,7 @@
 smarthop.sr920 パッケージで定義される列挙型の一覧です。
 
 <details>
-<summary>索引</summary>
+<summary>索引（クリックして開閉）</summary>
 <div>
 
 - [SR920CommandId](#sr920commandid)
