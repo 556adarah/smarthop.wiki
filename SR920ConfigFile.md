@@ -3,7 +3,7 @@
 <code><a href="SR920">SR920</a></code> クラスの <code><a href="SR920#load_config">load_config</a></code> メソッドで使用する JSON ファイルの設定項目です。
 
 <details>
-<summary>索引</summary>
+<summary>索引（クリックして開閉）</summary>
 <div>
 
 - [メンバー](#メンバー)
@@ -45,6 +45,14 @@
 - 初期値: `TX_20mW`
 - 補足: 各設定値が表す内容は <code><a href="Enums#sr920txpower">SR920TxPower</a></code> 列挙型を参照してください。
 
+#### 例
+
+```json
+{
+  "TX_POWER": "TX_20mW"
+}
+```
+
 ### ASYNC_FALLBACK_COUNT
 
 非同期通信切替回数を設定します。（v0.1 beta 3 以降）
@@ -54,12 +62,28 @@
 - 最大値: 255
 - 初期値: 2
 
+#### 例
+
+```json
+{
+  "ASYNC_FALLBACK_COUNT": 2
+}
+```
+
 ### LED
 
 LED 設定を指定します。
 
 - データ型: boolean
 - 初期値: `false`
+
+#### 例
+
+```json
+{
+  "LED": false
+}
+```
 
 ### DUMMY_SIZE
 
@@ -70,6 +94,14 @@ UART 通信における Dummy 部サイズを設定します。
 - 最大値: 1024
 - 初期値: 8
 
+#### 例
+
+```json
+{
+  "DUMMY_SIZE": 8
+}
+```
+
 ### ENABLE_ENCRYPTION
 
 暗号化パケットの中継制御を設定します。（v0.1 beta 3 以降）
@@ -77,12 +109,28 @@ UART 通信における Dummy 部サイズを設定します。
 - データ型: boolean
 - 初期値: `true`
 
+#### 例
+
+```json
+{
+  "ENABLE_ENCRYPTION": true
+}
+```
+
 ### AUTO_START
 
 NWK 自動スタート設定を指定します。
 
 - データ型: boolean
 - 初期値: `false`
+
+#### 例
+
+```json
+{
+  "AUTO_START": false
+}
+```
 
 ### MAC_RETRY_COUNT
 
@@ -93,6 +141,14 @@ MAC 再送回数を設定します。（v0.1 beta 3 以降）
 - 最大値: 7
 - 初期値: 3
 
+#### 例
+
+```json
+{
+  "MAC_RETRY_COUNT": 3
+}
+```
+
 ### NODE_TYPE
 
 ノードタイプを設定します。
@@ -102,6 +158,14 @@ MAC 再送回数を設定します。（v0.1 beta 3 以降）
 - 初期値: `SLEEP_ROUTER`
 - 補足: 各設定値が表す内容は <code><a href="Enums#sr920nodetype">SR920NodeType</a></code> 列挙型を参照してください。
 
+#### 例
+
+```json
+{
+  "NODE_TYPE": "SLEEP_ROUTER"
+}
+```
+
 ### PREFERRED_PARENT_NODE
 
 優先送信先の設定を指定します。（v0.1 beta 3 以降）
@@ -110,12 +174,28 @@ MAC 再送回数を設定します。（v0.1 beta 3 以降）
 - 値: ショートアドレスを表す 4 桁の 16 進数文字列
 - 最大サイズ: 3
 
+#### 例
+
+```json
+{
+  "PREFERRED_PARENT_NODE": ["0001"]
+}
+```
+
 ### DELETE_UNREACHABLE_NEIGHBOR_INFO
 
 送信失敗時の隣接情報削除を設定します。（v0.1 beta 3 以降）
 
 - データ型: boolean
 - 初期値: `false`
+
+#### 例
+
+```json
+{
+  "DELETE_UNREACHABLE_NEIGHBOR_INFO": false
+}
+```
 
 ### CHANNEL
 
@@ -130,12 +210,28 @@ MAC 再送回数を設定します。（v0.1 beta 3 以降）
 
 同一のネットワークに参加するすべての親機と子機で同じ値を設定してください。
 
+#### 例
+
+```json
+{
+  "CHANNEL": 33
+}
+```
+
 ### ENABLE_DATA_ENCRYPTION
 
 ユーザデータ暗号化を設定します。（v0.1 beta 3 以降）
 
 - データ型: boolean
 - 初期値: `true`
+
+#### 例
+
+```json
+{
+  "ENABLE_DATA_ENCRYPTION": true
+}
+```
 
 ### PAN_ID
 
@@ -149,6 +245,14 @@ PAN ID を設定します。
 
 同一のネットワークに参加するすべての親機と子機で同じ値を設定してください。
 
+#### 例
+
+```json
+{
+  "PAN_ID": "0001"
+}
+```
+
 ### ENCRYPTION_KEY
 
 暗号鍵を設定します。
@@ -161,6 +265,14 @@ PAN ID を設定します。
 
 同一のネットワークに参加するすべての親機と子機で同じ値を設定してください。
 
+#### 例
+
+```json
+{
+  "ENCRYPTION_KEY": "00000000000000000000000000000001"
+}
+```
+
 ### ENABLE_TIME_SYNC
 
 時刻同期設定を指定します。
@@ -172,8 +284,24 @@ PAN ID を設定します。
 
 同一のネットワークに参加するすべての親機と子機で同じ値を設定してください。
 
-`true` を指定した場合、<code><a href="#operation_mode">OPERATION_MODE</a></code> の値に応じた推奨設定値が設定されます。
-必ず、<code><a href="#operation_mode">OPERATION_MODE</a></code> も一緒に指定してください。
+`true` を指定する場合、<code><a href="#node_type">NODE_TYPE</a></code> および <code><a href="#operation_mode">OPERATION_MODE</a></code> の値に応じた推奨設定値が設定されます。
+必ず、<code><a href="#node_type">NODE_TYPE</a></code> および <code><a href="#operation_mode">OPERATION_MODE</a></code> も一緒に指定してください。
+
+#### 例
+
+```json
+{
+  "NODE_TYPE": "SLEEP_ROUTER",
+  "OPERATION_MODE": "POWER_SAVING",
+  "ENABLE_TIME_SYNC": true
+}
+```
+
+```json
+{
+  "ENABLE_TIME_SYNC": false
+}
+```
 
 ### OPERATION_MODE
 
@@ -188,18 +316,43 @@ SR 無線モジュールの動作タイプの種類（省電力、バランス�
 
 同一のネットワークに参加するすべての親機と子機で同じ値を設定してください。
 
+必ず、<code><a href="#node_type">NODE_TYPE</a></code> も一緒に指定してください。
+
+#### 例
+
+```json
+{
+  "NODE_TYPE": "SLEEP_ROUTER",
+  "OPERATION_MODE": "POWER_SAVING"
+}
+```
+
 ### FIXED_ADDRESSES
 
 固定アドレス設定を指定します。
 
 - データ型: object
-- キー：ショートアドレスを表す 4 桁の 16 進数文字列
+- キー: ショートアドレスを表す 4 桁の 16 進数文字列
 - 値: MAC アドレスを表す値に持つ 16 桁の 16 進数文字列
 
 #### 注釈
 
 すでに固定アドレス設定が登録されている場合、指定した設定は追加、あるいは上書きされます。
-既存の登録を削除したい場合は、<code><a href="SR920">SR920</a></code> クラスの <code><a href="SR920#control_fixed_address">control_fixed_address</a></code> メソッドを使用してください。
+既存の登録を削除したい場合は、`{}` （空のオブジェクト）を指定するか、<code><a href="SR920">SR920</a></code> クラスの <code><a href="SR920#control_fixed_address">control_fixed_address</a></code> メソッドを使用してください。
+
+<code><a href="#node_type">NODE_TYPE</a></code> が `COORDINATOR` あるいは `SLEEP_COORDINATOR` のときのみ、指定可能です。
+
+#### 例
+
+```json
+{
+  "NODE_TYPE": "COORDINATOR",
+  "FIXED_ADDRESSES": {
+    "0010": "0000000000004567",
+    "0011": "000000000000CDEF"
+  }
+}
+```
 
 ### $schema
 
@@ -208,6 +361,14 @@ Visual Studio Code 等のエディターで自動補完や入力エラーの検�
 
 - データ型: string
 - 値: `http://bit.ly/sr920_config_schema`
+
+#### 例
+
+```json
+{
+  "$schema": "http://bit.ly/sr920_config_schema"
+}
+```
 
 ---
 
